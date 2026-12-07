@@ -17,14 +17,13 @@ cask "appgrid" do
   app "AppGrid.app"
 
   # AppGrid is not notarized: clear the download quarantine so it opens without a Gatekeeper prompt.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/AppGrid.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "AppGrid.app"], chdir: "{{appdir}}"
   end
 
-  uninstall quit:       "dev.appgrid.AppGrid",
-            launchctl:  "dev.appgrid.AppGrid",
-            delete:     "~/Library/LaunchAgents/dev.appgrid.AppGrid.plist"
+  uninstall launchctl: "dev.appgrid.AppGrid",
+            quit:      "dev.appgrid.AppGrid",
+            delete:    "~/Library/LaunchAgents/dev.appgrid.AppGrid.plist"
 
   zap trash: "~/Library/Preferences/dev.appgrid.AppGrid.plist"
 
