@@ -10,6 +10,3 @@ brew install --cask ebgdev/tap/appgrid
 
 Update with `brew upgrade --cask appgrid`, remove with `brew uninstall --cask appgrid`
 (add `--zap` to delete its settings too).
-
-**Türkçe:** Kurmak için `brew install --cask ebgdev/tap/appgrid`, güncellemek için
-`brew upgrade --cask appgrid`, kaldırmak için `brew uninstall --cask appgrid`.
