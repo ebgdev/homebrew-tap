@@ -1,6 +1,6 @@
 cask "appgrid" do
-  version "1.2.0"
-  sha256 "bd7a34c69d32a10bd23e893f17bd1a9d090d37118c52329773eef48d5727cece"
+  version "1.3.0"
+  sha256 "e625b7e36d6351a44b8ec8e7431eb856479a2af079d5113fd68b09f4c2022f0f"
 
   url "https://github.com/ebgdev/AppGrid/releases/download/v#{version}/AppGrid-#{version}.dmg"
   name "AppGrid"
@@ -11,6 +11,8 @@ cask "appgrid" do
     url :url
     strategy :github_latest
   end
+
+  auto_updates true
 
   depends_on macos: ">= :ventura"
 
