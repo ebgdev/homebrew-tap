@@ -1,6 +1,6 @@
 cask "appgrid" do
-  version "1.3.1"
-  sha256 "966e3e0701efd061dd654fb81f317da2422a2058bc4daa1334cc759c36e7ff21"
+  version "1.3.2"
+  sha256 "34191ffb8edd6fcec2127d4690ec3898cdc555003e26821d7a833ec7982bbddd"
 
   url "https://github.com/ebgdev/AppGrid/releases/download/v#{version}/AppGrid-#{version}.dmg"
   name "AppGrid"
